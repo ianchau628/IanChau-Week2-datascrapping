@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "title": "Machine Learning Trends &amp; 2026 Forecast",
+    "url": "https://tech-analytics.com/ml-2026",
+    "content": "<div>The future of AI is <b>bright</b>.</div>",
+    "date": "2026-01-31T10:00:00Z",
+    "author": "J. Doe",
+    "status": "published"
+  },
+  {
+    "id": 2,
+    "title": "Clean Code in Python",
+    "url": "ftp://broken-link.com",
+    "content": "Writing clean code is essential.",
+    "date": "31-01-2026",
+    "author": null,
+    "status": "active"
+  },
+  {
+    "id": 3,
+    "title": "Data Engineering: The &#x27;Hard&#x27; Truth",
+    "url": "https://data-pros.io/blog/truth",
+    "content": "<p>Encoding issues can be annoying &copy;</p>",
+    "date": "Jan 30, 2026",
+    "author": "Sarah Jenkins",
+    "status": "active"
+  },
+  {
+    "id": 4,
+    "title": "",
+    "url": "https://valid-url.com/missing-title",
+    "content": "This record has a missing title field for validation testing.",
+    "date": "2026/01/29",
+    "author": "System",
+    "status": "error"
+  },
+  {
+    "id": 5,
+    "title": "Scraping JavaScript Frameworks",
+    "url": "not_a_valid_url",
+    "content": "Learn how to scrape React sites.",
+    "date": "2026-01-28 14:00",
+    "author": "DevGuru",
+    "status": "pending"
+  },
+  {
+    "id": 6,
+    "title": "Banking Data Analysis Project",
+    "url": "https://finance-hub.net/python-banking",
+    "content": "Analysis of <code>Bank.csv</code> datasets using Pandas.",
+    "date": "2026-01-29",
+    "author": "DataAnalyst_99",
+    "status": "published"
+  },
+  {
+    "id": 7,
+    "title": "Understanding Balkan Style Basketball",
+    "url": "https://hoops-intl.com/styles/balkan",
+    "content": "Exploring the tactical depth of European basketball.",
+    "date": "Thursday, Jan 29",
+    "author": "Coach Petrovic",
+    "status": "active"
+  },
+  {
+    "id": 8,
+    "title": "Python Data Cleaning 101",
+    "url": "https://code-academy.com/courses/cleaning",
+    "content": "Raw data is <i>never</i> ready for production.",
+    "date": "2026-01-31T08:15:00Z",
+    "author": null,
+    "status": "draft"
+  },
+  {
+    "id": 9,
+    "title": "Automation with Selenium &amp; Beautiful Soup",
+    "url": "https://web-automation.org/tools",
+    "content": "Manual tasks are a thing of the past.",
+    "date": "2025-12-25",
+    "author": "AutoBot",
+    "status": ""
+  },
+  {
+    "id": 10,
+    "title": "Global Economy Report 2026",
+    "url": "https://economy-view.com/report/2026",
+    "content": "Detailed insights into global financial markets.",
+    "date": "2026-02-01",
+    "author": "EconTeam",
+    "status": "active"
+  }
+]

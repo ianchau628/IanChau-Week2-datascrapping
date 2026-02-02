@@ -1,0 +1,44 @@
+======================================================================
+DATA QUALITY REPORT
+======================================================================
+
+SUMMARY STATISTICS
+----------------------------------------------------------------------
+Total records processed: 10
+Valid records: 8
+Invalid records: 2
+Validation success rate: 80.00%
+
+FIELD COMPLETENESS (Cleaned Data)
+----------------------------------------------------------------------
+author                        :  80.00%
+content                       : 100.00%
+date                          :  90.00%
+id                            : 100.00%
+status                        :  90.00%
+title                         :  90.00%
+url                           : 100.00%
+
+COMMON VALIDATION FAILURES
+----------------------------------------------------------------------
+Missing required field                            :   1 occurrences
+Title validation failed                           :   1 occurrences
+URL validation failed                             :   1 occurrences
+
+INVALID RECORDS DETAILS
+----------------------------------------------------------------------
+
+Record 1:
+  - Missing required field: title
+  - Title validation failed: Content too short: 0 characters (minimum: 3)
+  title: 
+  url: https://valid-url.com/missing-title
+  content: This record has a missing title field for validati...
+
+Record 2:
+  - URL validation failed: Invalid URL format: missing scheme or domain
+  title: Scraping JavaScript Frameworks
+  url: not_a_valid_url
+  content: Learn how to scrape React sites.
+
+======================================================================
